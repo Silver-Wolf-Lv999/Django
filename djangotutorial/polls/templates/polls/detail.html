@@ -6,13 +6,37 @@
     <title>Detail</title>
 </head>
 <body>
-    <h1>{{ question.question_id }}</h1>
-    <ul>
-        {% for choice in question.choice_set.all %}
-            <li>
-                {{ choice.choice_text }}
-            </li>
-        {% endfor %}
-    </ul>
+    <!-- 创建表单 -->
+    <form action="{% url "polls:vote" question.id %}" method="post">
+        <!--使POST正常-->
+        {% csrf_token %}
+        <!--设置边框，也可以说是设置区域-->
+        <fieldset>
+            <!--边框标题-->
+            <legend>
+                <h1>
+                    {{ question.question_text }}
+                </h1>
+            </legend>
+            <!-- 判断错误 -->
+            {% if error_message %}
+                <p>
+                    <strong>
+                        {{ error_message }}
+                    </strong>
+                </p>
+            {% endif %}
+            {% for choice in question.choice_set.all %}
+                <!-- forloop.counter是计算for循环次数 -->
+                <input type="radio" name="choice" id="choice{{ forloop.counter }}" value="{{ choice.id }}">
+                <label for="choice{{ forloop.counter }}">
+                    {{ choice.choice_text }}
+                </label>
+                <br>
+            {% endfor %}
+        </fieldset>
+        <!-- 我没有理解这里的按钮怎么用 -->
+        <input type="submit" name="" id="" value="Vote">
+    </form>
 </body>
 </html>
