@@ -8,6 +8,7 @@ from .models import Choice, Question
 
 # Create your views here.
 
+
 # 调用通用模板ListView，这个是Django专门展示对象的通用视图
 class IndexView(generic.ListView):
     template_name = "polls/index.html"
@@ -16,14 +17,17 @@ class IndexView(generic.ListView):
     def get_queryset(self):
         # 这里是排序"-pub_date"为降序，"pub_date"为升序[:5]是取前五
         return Question.objects.order_by("pub_date")[:5]
-    
+
+
 class DetailView(generic.DetailView):
     model = Question
     template_name = "polls/detail.html"
 
+
 class ResultsView(generic.DetailView):
     model = Question
     template_name = "polls/results.html"
+
 
 def vote(request, question_id):
     question = get_object_or_404(Question, pk=question_id)

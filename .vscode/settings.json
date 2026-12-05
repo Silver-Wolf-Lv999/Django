@@ -1,5 +1,8 @@
 {
   "python-envs.defaultEnvManager": "ms-python.python:pipenv",
+  "python.analysis.enableDjangoSupport": true,
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.autoImportCompletions": true,
   "sqltools.connections": [
     {
       "previewLimit": 50,
@@ -7,5 +10,6 @@
       "name": "sqlite",
       "database": "${workspaceFolder:Django}/djangotutorial/db.sqlite3"
     }
-  ]
+  ],
+  "sqltools.useNodeRuntime": true
 }
