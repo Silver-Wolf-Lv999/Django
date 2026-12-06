@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "fingerprint": "version=6.1.4|django/db/models/base.py:100012:1796416529293|django/db/models/fields/__init__.py:103144:1796416529294|django/db/models/lookups.py:28879:1796416529293|django/db/models/fields/related_descriptors.py:69877:1796416529295|django/db/models/fields/related.py:85818:1796416529295|django/db/models/query.py:120227:1796416529294|django/db/models/sql/query.py:123915:1796416529296",
+  "fingerprint": "version=6.1.4|django/db/models/base.py:100012:1796445031774|django/db/models/fields/__init__.py:103144:1796445031776|django/db/models/lookups.py:28879:1796445031775|django/db/models/fields/related_descriptors.py:69877:1796445031777|django/db/models/fields/related.py:85818:1796445031777|django/db/models/query.py:120227:1796445031775|django/db/models/sql/query.py:123915:1796445031778",
   "tables": {
     "django_version": "6.1.4",
     "site_packages_path": "/home/mech-priest/.local/share/virtualenvs/Django-dTZaMrxj/lib/python3.14/site-packages",
-    "generated_at_unix_ms": 1796424739499,
+    "generated_at_unix_ms": 1796445048808,
     "core_lookups": [
       "exact",
       "iexact",
